@@ -31,6 +31,8 @@ MyProject/
     └── output.png
 ```
 
+![image alt](https://github.com/princesingh0f7-cmd/Mini-project-html-css/blob/main/image/MIni-project-01.png?raw=true)
+
 ## Deployment
 
 The website is deployed on Netlify:
@@ -89,6 +91,8 @@ MyProject/
 6. Styled input fields and Login button.
 7. Tested the webpage in the browser.
 8. Deployed the project using Netlify.
+
+![image alt](https://github.com/princesingh0f7-cmd/Mini-project-html-css/blob/main/image/Mini-project-02.png?raw=true)
 
 ## Deployment
 
