@@ -1,0 +1,57 @@
+* {
+  padding: 0px;
+  border: 0px;
+  margin: 0px;
+  background-color: black;
+}
+h1 {
+  color: white;
+}
+#Container {
+  height: 200px;
+  width: 300px;
+  background-color: white;
+  position: relative;
+}
+#circle {
+  height: 100px;
+  width: 100px;
+  background-color: red;
+  border-radius: 50%;
+  position: relative;
+  left: 100px;
+  top: 50px;
+}
+#sweden {
+  height: 200px;
+  width: 300px;
+  background-color: yellow;
+  position: relative;
+}
+
+.box {
+  background-color: blue;
+  position: absolute;
+}
+
+.first,
+.third {
+  height: 85px;
+  width: 85px;
+}
+.third {
+  bottom: 0px;
+}
+.second,
+.fourth {
+  height: 85px;
+  width: 170px;
+}
+.second {
+  top: 0px;
+  right: 0px;
+}
+.fourth {
+  bottom: 0px;
+  right: 0px;
+}
